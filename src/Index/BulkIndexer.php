@@ -89,7 +89,7 @@ class BulkIndexer
         }
         $this->updateAnyErrors();
         $this->result['skipped'] = $this->skipped;
-        BulkBuildStateUpdateJob::dispatch($this->indexModel, $this->baseModel, $this->buildMaps);
+//        BulkBuildStateUpdateJob::dispatch($this->indexModel, $this->baseModel, $this->buildMaps);
         $this->took = $this->getTime();
 
         return $this;
